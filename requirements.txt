@@ -1,0 +1,7 @@
+protobuf
+protobuf_decoder
+psutil
+pycryptodome
+PyJWT
+Requests
+protobuf==5.28.3
